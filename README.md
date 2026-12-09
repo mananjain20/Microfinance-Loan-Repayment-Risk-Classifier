@@ -1,7 +1,8 @@
 # Microfinance Loan Repayment Risk Classifier (Case Study No. 136)
 
 **Course:** Machine Learning Fundamentals — Module V: Supervised Learning (Classification | CO3)  
-**Student:** Manan Jain | **Roll No:** 150096725166 | **Cohort:** Sam Altman
+**Student:** Manan Jain | **Roll No:** 150096725166 | **Cohort:** Sam Altman  
+**Live Streamlit App:** [https://microfinance-loan-risk-classifier.streamlit.app/](https://microfinance-loan-risk-classifier.streamlit.app/)
 
 ---
 
@@ -26,8 +27,9 @@ This project builds an explainable **Decision Tree Classifier** to categorize mi
 │   └── generate_dataset.py                         # Reproducible dataset generation script (seed=42)
 ├── model/
 │   └── decision_tree_model.pkl                     # Saved DecisionTreeClassifier (max_depth=4)
-└── notebook/
-    └── loan_risk_analysis.ipynb                    # EDA, depth 2–5 comparison, and model export
+├── notebook/
+│   └── loan_risk_analysis.ipynb                    # EDA, depth 2–5 comparison, and model export
+└── requirements.txt                                # Python dependencies for Streamlit Cloud
 ```
 
 ---
@@ -58,4 +60,4 @@ This project builds an explainable **Decision Tree Classifier** to categorize mi
    /usr/bin/python3 -m streamlit run app/app.py
    ```
 
-*(Note: The `76.25%` accuracy shown in the app is overall test-set accuracy across the 160-borrower evaluation split, not individual prediction confidence. Online deployment is pending.)*
+*(Note: The `76.25%` accuracy shown in the app is overall test-set accuracy across the 160-borrower evaluation split, not individual prediction confidence.)*
