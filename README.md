@@ -2,7 +2,7 @@
 
 **Course:** Machine Learning Fundamentals — Module V: Supervised Learning (Classification | CO3)  
 **Student:** Manan Jain | **Roll No:** 150096725166 | **Cohort:** Sam Altman  
-**Live Streamlit App:** [https://microfinance-loan-risk-classifier.streamlit.app/](https://microfinance-loan-risk-classifier.streamlit.app/)
+**Live Streamlit App:** [https://microfinance-loan-repayment-risk-classifier-mnxbrwn8ahdbpvhom3.streamlit.app/](https://microfinance-loan-repayment-risk-classifier-mnxbrwn8ahdbpvhom3.streamlit.app/)
 
 ---
 
